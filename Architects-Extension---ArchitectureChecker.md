@@ -21,7 +21,7 @@ Architect Checker 8.0.x, 8.1.x, 8.2.x
 Please see: Extension Link Installation
 
 **Packaging, delivering and analyzing your source code**
-**CASTARCHITECT file**
+CASTARCHITECT file
 
 **What results can you expect?**
 Architecture Rules and Violations
