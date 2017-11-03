@@ -1,7 +1,7 @@
-***Description***
+*****Description*****
 Golden Nuggets Kit is a drive by the GAIC Architect Team to develop Standard Architecture Checker Kit Framework/Business Criteria wise. This Kit can be reused to provide Standard Nuggets in any application developed on identified frameworks.
 
-The Output of this drive is the Architecture Standard Kit which contains rules or a combination of rules whose violation can be presented as golden nuggets to the Business
+The Output of this drive is the Architecture Standard Kit which contains rules or a combination of rules whose violation can be presented as golden nuggets to the Business.
 
 ***Your Extension Support versions***
 It is initial version. 
