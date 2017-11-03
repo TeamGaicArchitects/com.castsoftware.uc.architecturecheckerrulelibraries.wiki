@@ -37,5 +37,5 @@ NA
 ## **Limitations**
 NA
 
-**In this section we list the most significant functional limitations that may affect the analysis of applications:**
+### **In this section we list the most significant functional limitations that may affect the analysis of applications:**
 Initial Version
