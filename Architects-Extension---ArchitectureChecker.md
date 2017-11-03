@@ -8,7 +8,7 @@ It is initial version.
 
 ***This extension provides the following support:***
 
-* Architect Violations
+* Architecture Violations
 * Golden Nuggets
 
 ***CAST AIP compatibility***
