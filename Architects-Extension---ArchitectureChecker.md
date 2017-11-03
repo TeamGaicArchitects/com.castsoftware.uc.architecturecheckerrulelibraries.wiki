@@ -1,54 +1,47 @@
-Description
-In what situation should you install this extension?
-Your Extension Support versions
+*Description*
+Golden Nuggets Kit is a drive by the GAIC Architect Team to develop Standard Architecture Checker Kit Framework/Business Criteria wise. This Kit can be reused to provide Standard Nuggets in any application developed on identified frameworks.
 
-if you technology has released several versions it is important to describe which versions are supported
-Function Point, Quality and Sizing support
+The Output of this drive is the Architecture Standard Kit which contains rules or a combination of rules whose violation can be presented as golden nuggets to the Business
 
-This extension provides the following support:
+*Your Extension Support versions*
+It is initial version. 
 
-    Function Points (transactions): a green tick indicates that OMG Function Point counting and Transaction Risk Index are supported
+**This extension provides the following support:**
 
-    Quality and Sizing: a green tick indicates that CAST can measure size and that a minimum set of Quality Rules exist
+* Architect Violations
+* Golden Nuggets
 
-CAST AIP compatibility
-
-This extension is compatible with:
-Supported DBMS servers
-
-This extension is compatible with the following DBMS servers:
-
-    Server 1
-    Server 2
-    Server 3
+*CAST AIP compatibility*
+Compatible with 8.0.x, 8.1.x, 8.2.x
 
 Prerequisites
 
-    list of the prerequisite for the extension
+    Architect Checker 8.0.x, 8.1.x, 8.2.x
 
-Bug Fix List
-
-    link to the bug fix list comared with the previous versions
-
-Download and installation instructions
+**Download and installation instructions**
 
 Please see: Extension Link Installation
+
 Packaging, delivering and analyzing your source code
 
-Decribe the steps to package, install and analyse your source code.
-What results can you expect?
-Objects
+**Decribe the steps to package, install and analyse your source code.**
 
-List the objects that can be seen in enlighten.
-Links
+CASTARCHITECT file
+**What results can you expect?**
+Architecture violations
 
-List the links created that can be seen in enlighten.
-Quality rules
+**List the objects that can be seen in enlighten.**
+NA
 
-List of the quality rules provided by the extension
-Limitations
+**List the links created that can be seen in enlighten.**
+NA
 
-In this section we list the most significant functional limitations that may affect the analysis of applications using Entity Framework:
+**List of the quality rules provided by the extension**
+NA
+**Limitations**
 
-    Limitation 1
-    Limitation 2
+NA
+
+In this section we list the most significant functional limitations that may affect the analysis of applications:
+
+NA
