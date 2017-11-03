@@ -1,1 +1,1 @@
-Welcome to the com.castsoftwaare.uc.architecturecheckerrulelibraries wiki!
+Welcome to the com.castsoftware.uc.architecturecheckerrulelibraries wiki!
