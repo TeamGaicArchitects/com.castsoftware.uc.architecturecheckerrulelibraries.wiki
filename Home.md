@@ -1,5 +1,5 @@
 # **Architecture Checker Rule Libraries Kit**
-## *****Description*****
+# *****Description*****
 This kit contains a set of rules designed in the architecture checker and this can be reused to provide Standard Nuggets in any application developed on identified frameworks by detecting quality rules whose violation can be presented as golden nuggets for the Business.
 
 # ***Extension Support versions***
@@ -24,13 +24,13 @@ CASTARCHITECT file
 # **What results can you expect?**
 Architecture Rules and Violations
 
-## **List the objects that can be seen in enlighten.**
+# **List the objects that can be seen in enlighten.**
 NA
 
-## **List the links created that can be seen in enlighten.**
+# **List the links created that can be seen in enlighten.**
 NA
 
-## **List of the quality rules provided by the extension**
+# **List of the quality rules provided by the extension**
 ### Bypass of layer: User Interface calling directly the database
 * Angular JS         -> Any technology -> DB (Oracle, MSSQL, Sybase, DB2 UDB, DB2 z/OS, SQL files)
 * Legacy web      -> Any technology -> DB (Oracle, MSSQL, Sybase, DB2 UDB, DB2 z/OS, SQL files)
@@ -57,5 +57,5 @@ NA
 ## **Limitations**
 NA
 
-### **In this section we list the most significant functional limitations that may affect the analysis of applications:**
+## **In this section we list the most significant functional limitations that may affect the analysis of applications:**
 Initial Version
