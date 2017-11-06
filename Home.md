@@ -31,7 +31,8 @@ NA
 NA
 
 ## **List of the quality rules provided by the extension**
-NA
+* Bypass of layer: User Interface calling directly the database
+* Performance: DB layer accessing XXL Tables using sql queries in loop
 
 ## **Limitations**
 NA
