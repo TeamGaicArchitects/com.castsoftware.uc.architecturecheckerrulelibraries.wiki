@@ -31,7 +31,7 @@ NA
 NA
 
 ## **List of the quality rules provided by the extension**
-* * Bypass of layer: User Interface calling directly the database
+Bypass of layer: User Interface calling directly the database
 * Angular JS         -> Any technology -> DB (Oracle, MSSQL, Sybase, DB2 UDB, DB2 z/OS, SQL files)
 * Legacy web      -> Any technology -> DB (Oracle, MSSQL, Sybase, DB2 UDB, DB2 z/OS, SQL files)
 * Flex                    -> Any technology -> DB (Oracle, MSSQL, Sybase, DB2 UDB, DB2 z/OS, SQL files)
@@ -42,7 +42,7 @@ NA
 * .Net Silverlight -> Any technology -> DB (Oracle, MSSQL, Sybase, DB2 UDB, DB2 z/OS, SQL files)
 * .Net WPF          -> Any technology -> DB (Oracle, MSSQL, Sybase, DB2 UDB, DB2 z/OS, SQL files)
 
-* Performance: DB layer accessing XXL Tables using sql queries in loop
+Performance: DB layer accessing XXL Tables using sql queries in loop
 Angular JS         -> Any technology -> DB (Oracle, MSSQL, Sybase, DB2 UDB, DB2 z/OS, SQL files)
 Legacy web      -> Any technology -> DB (Oracle, MSSQL, Sybase, DB2 UDB, DB2 z/OS, SQL files)
 Flex                    -> Any technology -> DB (Oracle, MSSQL, Sybase, DB2 UDB, DB2 z/OS, SQL files)
