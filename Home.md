@@ -1,6 +1,6 @@
 # **Architecture Checker Rule Libraries Kit**
 ## *****Description*****
- This kit contains a set of rules designed in the architecture checker and can be reused to provide Standard Nuggets in any application developed on identified frameworks.
+This kit contains a set of rules designed in the architecture checker and this can be reused to provide Standard Nuggets in any application developed on identified frameworks by detecting quality rules whose violation can be presented as golden nuggets for the Business.
 
 # ***Extension Support versions***
 It is initial version. 
