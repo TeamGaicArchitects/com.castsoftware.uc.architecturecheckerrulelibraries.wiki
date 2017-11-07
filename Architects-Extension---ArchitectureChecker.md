@@ -1,12 +1,14 @@
 # **Architecture Checker Rule Libraries Kit**
 # *****Description*****
-This kit contains a set of rules designed in the architecture checker and this can be reused to provide Standard Nuggets in any application developed on identified frameworks by detecting quality rules whose violation can be presented as golden nuggets for the Business.
+This kit contains a set of "Architectural Rules" designed in Architecture Checker. This can be reused to provide Standard Nuggets in any application developed on identified frameworks by detecting quality rules which has this violation. It can be presented as Golden Nuggets for the Business. The Cast Architect file is a well-thought combination of multiple rules to report Structural Flaws in the application if violated. It has been created for different combination of technologies and framework.
+
+This can be used specifically to find the Golden Nuggets and if you have the specified technologies and framework in the application.
 
 # ***Extension Support versions***
 It is initial version. 
 
 # ***This extension provides the following support:***
-* Architecture Violations
+* Structural Violations
 * Golden Nuggets
 
 # ***CAST AIP compatibility***
@@ -16,13 +18,17 @@ Compatible with 8.0.x, 8.1.x, 8.2.x
 Architect Checker 8.0.x, 8.1.x, 8.2.x
 
 # **Download and installation instructions**
-Please see: Extension Link Installation
+a) Download the Extension from Cast Extend.
+b) Choose the appropriate Cast Architect Rule based on technology and framework.
+c) Open the Cast Architect File. Connect to your application.
+d) Check Model to see if there are any violations.
+e) If violations are present, then it can be presented as golden nugget.
 
 # **Packaging, delivering and analyzing your source code**
 CASTARCHITECT file
 
 # **What results can you expect?**
-Architecture Rules and Violations
+This kit brings out the Structural Violations if applicable in the application. 
 
 # **List the objects that can be seen in enlighten.**
 NA
